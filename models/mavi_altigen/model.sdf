@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <model name="mavi_altigen">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual">
+        <geometry>
+          <polyline>
+            <point>2 0</point>
+            <point>1 1.732</point>
+            <point>-1 1.732</point>
+            <point>-2 0</point>
+            <point>-1 -1.732</point>
+            <point>1 -1.732</point>
+            <height>0.01</height>
+          </polyline>
+        </geometry>
+        <material>
+          <ambient>0 0 1 1</ambient>
+          <diffuse>0 0 1 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <model name="kirmizi_ucgen">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual">
+        <geometry>
+          <polyline>
+            <point>0 0.577</point>
+            <point>-0.5 -0.289</point>
+            <point>0.5 -0.289</point>
+            <height>0.01</height>
+          </polyline>
+        </geometry>
+        <material>
+          <ambient>1 0 0 1</ambient>
+          <diffuse>1 0 0 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
